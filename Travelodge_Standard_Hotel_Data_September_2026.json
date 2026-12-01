@@ -1870,6 +1870,12 @@
   "phone": "08715 591858",
   "verified": true
  },
+  {
+  "name": "WEST BROMWICH",
+  "address": "3 PROVIDENCE PL WEST BROMWICH B70 8SZ",
+  "phone": "08719 846121",
+  "verified": false
+ },
  {
   "name": "WESTON SUPER MARE",
   "address": "WINDWHISTLE ROAD WESTON SUPER MARE BS23 4PZ",
